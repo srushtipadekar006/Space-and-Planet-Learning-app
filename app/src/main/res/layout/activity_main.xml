@@ -1,0 +1,38 @@
+<AbsoluteLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/space">
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Space and Planet Learning"
+    android:textSize="45dp"
+    android:gravity="center_horizontal"
+    android:textColor="@color/white"
+    android:textStyle="italic" />
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_x="93dp"
+        android:layout_y="489dp"
+        android:text="Start Learning"
+        android:textColor="@color/white"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="243dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_x="93dp"
+        android:layout_y="567dp"
+        android:text="Start Queez"
+        android:textColor="@color/white"
+        android:textSize="30sp" />
+
+</AbsoluteLayout>

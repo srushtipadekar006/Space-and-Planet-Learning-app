@@ -1,0 +1,83 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical">
+<Button
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="BACK"
+    android:id="@+id/back3"
+    android:textSize="20dp"
+    />
+    <TextView
+        android:id="@+id/queno"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Question 1"
+        android:textColor="@color/white"
+        android:textSize="20dp" />
+    <TextView
+    android:id="@+id/que"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:text="What is the closest planet to the Sun?"
+    android:textColor="@color/white"
+    android:textSize="20dp" />
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:id="@+id/rg">
+        <RadioButton
+            android:hint="rb1"
+            android:id="@+id/rb1"
+            android:text="earth"
+            android:textColor="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:hint="rb2"
+            android:id="@+id/rb2"
+            android:textColor="@color/white"
+            android:layout_width="421dp"
+            android:layout_height="wrap_content"
+            android:text="Mars" />
+        <RadioButton
+            android:hint="rb3"
+            android:id="@+id/rb3"
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:text="Mercury"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:hint="rb4"
+            android:id="@+id/rb4"
+            android:textColor="@color/white"
+            android:text="Venus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+    <AbsoluteLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check"
+                android:textSize="20sp"
+                android:id="@+id/check"
+                android:layout_gravity="center_horizontal"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next"
+        android:textSize="20sp"
+        android:id="@+id/n"
+        android:layout_x="210dp"
+        android:enabled="false"
+        android:layout_gravity="right"/>
+    </AbsoluteLayout>
+</LinearLayout>
